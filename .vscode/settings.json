@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${env:HOME}/ssenv/bin/python",
+  "python.terminal.activateEnvironment": true
+}
